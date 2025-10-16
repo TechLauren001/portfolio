@@ -220,7 +220,6 @@ nav{
         height: 250px;
         top: 16px;
         left: 16px;
-        pa 
     }
 }
 
@@ -303,9 +302,7 @@ nav{
     color:#F5DF4E;
     font-weight: 600;
 }
-.cv-info{
-    /* padding: 20px; */
-}
+   /* padding: 20px; */
 .cv-info a{
     color: black;
     font-weight: 600;
@@ -361,9 +358,7 @@ nav{
 
 /* works sec */
 
-.works{
 
-}
 .works p{
     text-align: center;
     padding: 20px;
@@ -380,7 +375,7 @@ nav{
     border: thin solid black;
     border-radius: 20px;
     width: 400px;
-    height: 400px;
+    /* height: 400px; */
     background-color: #F5DF4E;
     padding: 20px;
     color: white;
@@ -452,8 +447,11 @@ nav{
 }
 .container4 img{
  width: 350px;
- height: 250px;
+ height: 180px;
  padding: 14px 20px;
+ /* border: 2px solid black; */
+
+ /* margin-bottom: 20px;     */
  /* border-bottom-right-radius: 20px;
  border-bottom-left-radius: 20px;
   */
@@ -616,9 +614,6 @@ nav{
 }
 
 
-
-
-
 .contact{
     background-color: #F5DF4E;
   
@@ -638,14 +633,16 @@ nav{
     text-align: center;
 }
 form{
-    max-width: 400px;
+    /* width: auto; */
+    /* max-width: 400px; */
     margin: 0 auto;
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 input, textarea{
-    width: 100%;
+    width: 90%;
+    margin: 10px;
     padding: 12px;
     border: 1px solid yellow;
     border-radius: 6px;
